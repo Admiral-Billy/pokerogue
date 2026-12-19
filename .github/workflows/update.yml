@@ -1,8 +1,9 @@
 name: Build and Package Game
 
 on:
+  workflow_dispatch:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '21 */3 * * *'
   push:
     branches: [main]
 
